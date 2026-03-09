@@ -91,3 +91,4 @@ def tentar_restart_wrapper(
             extra={"loja": loja, "host": host, "erro": str(erro)},
         )
         return False
+#force
